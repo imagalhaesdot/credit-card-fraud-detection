@@ -51,17 +51,20 @@ Foram utilizados três modelos:
 
 ## Resultados
 
-| Modelo | Precision | Recall | F1-score |
-|---|---:|---:|---:|
-| Regressão Logística | 89,71% | 62,24% | 73,49% |
-| Random Forest | 96,05% | 74,49% | 83,91% |
-| Random Forest Balanceado | 94,81% | 74,49% | 83,43% |
+Modelo	Precision	Recall	F1-score
+Regressão Logística	83,12%	65,31%	73,14%
+Random Forest	94,12%	81,63%	87,43%
+Random Forest Balanceado	96,05%	74,49%	83,91%
 
 ## Conclusão
 
-O modelo Random Forest apresentou o melhor desempenho geral nesta execução, alcançando 96,05% de Precision e 83,91% de F1-score.
+## Conclusão
 
-O projeto demonstrou a importância da avaliação de diferentes métricas em problemas de classificação com dados desbalanceados, especialmente no contexto de detecção de fraudes financeiras.
+O modelo Random Forest apresentou o melhor desempenho geral nesta execução, alcançando Precision de 94,12%, Recall de 81,63% e F1-score de 87,43%.
+
+Embora o Random Forest Balanceado tenha apresentado maior Precision (96,05%), o Random Forest convencional obteve maior Recall e F1-score, demonstrando melhor equilíbrio entre a identificação de fraudes e a confiabilidade dos alertas.
+
+Os resultados reforçam a importância de avaliar diferentes métricas em conjuntos de dados desbalanceados.
 
 ## Aprendizados
 
